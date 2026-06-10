@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Form</title>
+        <style>
+            .container-1{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container-1">
+            <form>
+                <h1>Student Registration Form</h1>
+                <label>Student Name</label><br>
+                <input type="text" required><br><br>
+                <label>Mobile No.</label><br>
+                <input type="tel" required><br><br>
+                <label>Email Id</label><br>
+                <input type="email" required><br><br>
+                <label>Password</label><br>
+                <input type="password" required><br><br>
+                <label>Confirm-Password</label><br>
+                <input type="password" required><br><br>
+                <label>Date Of Birth</label><br>
+                <input type="date"><br><br>
+                <label>Gender</label><br>
+                <input type="radio" name="gender" value="Male" required>
+                <label>Male</label>
+                <input type="radio" name="gender" value="Female" required>
+                <label>Female</label><br><br>
+                <label>Select Course</label><br>
+                <select required>
+                    <option>MERN Stack</option>
+                    <option>Java Stack</option>
+                    <option>Python Stack</option>
+                </select><br><br>
+                <label>Select Branch</label><br>
+                <input type="radio" name="branch" value="CSE" required>
+                <label>CSE</label>
+                <input type="radio" name="branch" value="IT" required>
+                <label>IT</label>
+                <input type="radio" name="branch" value="ECE" required>
+                <label>ECE</label>
+                <input type="radio" name="branch" value="EEE" required>
+                <label>EEE</label><br><br>
+                <label>Address</label><br>
+                <textarea rows="5" cols="20"></textarea><br><br>
+                <input type="submit" value="Register">
+                <input type="reset">
+                <a href="LoginForm.html">Login</a>
+            </form>
+        </div>
+    </body>
+</html>
